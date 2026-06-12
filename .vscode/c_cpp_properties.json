@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json",
+      "includePath": [
+        "${workspaceFolder}/inc",
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/soem_lib/soem",
+        "${workspaceFolder}/soem_lib/osal",
+        "${workspaceFolder}/soem_lib/osal/linux",
+        "${workspaceFolder}/soem_lib/oshw/linux",
+        "${workspaceFolder}/libfranka/include",
+        "${workspaceFolder}/libfranka/common/include",
+        "${workspaceFolder}/libfranka/examples",
+        "/usr/include/eigen3",
+        "/opt/openrobots/include",
+        "/usr/include/Poco"
+      ],
+      "defines": [
+        "__linux__",
+        "KISTAR_HAS_FRANKA=1"
+      ],
+      "compilerPath": "/usr/bin/g++",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}

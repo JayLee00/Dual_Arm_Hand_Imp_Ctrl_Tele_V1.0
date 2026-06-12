@@ -1,0 +1,36 @@
+# Build / install artifacts
+build/
+install/
+ros2/build/
+ros2/install/
+ros2/log/
+
+# CMake / IDE
+cmake-build-*/
+.cache/
+.vs/
+*.user
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.mypy_cache/
+
+# Editor / local
+.cursor/
+*.swp
+*~
+
+# Logs / temp
+*.log
+/tmp/
+
+# Compiled libs (rebuild from source)
+*.o
+*.so
+*.a
+
+# Env / secrets
+.env
+*.pem

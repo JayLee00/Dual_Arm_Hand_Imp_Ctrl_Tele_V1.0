@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>trajectory_receiver</name>
+  <version>0.0.1</version>
+  <description>Receive MoveIt FollowJointTrajectory goals over ROS 2 LAN.</description>
+
+  <maintainer email="psw@kist.re.kr">psw</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_action</depend>
+  <depend>control_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>trajectory_msgs</depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>python3-matplotlib</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

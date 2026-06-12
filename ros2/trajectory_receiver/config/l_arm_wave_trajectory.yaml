@@ -1,0 +1,26 @@
+# L arm 웨이브 궤적 (arm_index=1) — 왕복 운동 4포인트
+action_name: /fr3_l_arm_controller/follow_joint_trajectory
+joint_names:
+  - fr3_l_joint1
+  - fr3_l_joint2
+  - fr3_l_joint3
+  - fr3_l_joint4
+  - fr3_l_joint5
+  - fr3_l_joint6
+  - fr3_l_joint7
+points:
+  - time_from_start: 0.0
+    positions: [0.00, -0.70, 0.00, -2.30, 0.00, 1.50, 0.70]
+    velocities: [0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00]
+  - time_from_start: 0.8
+    positions: [-0.18, -0.55, -0.12, -2.05, -0.15, 1.72, 0.92]
+    velocities: [-0.35, 0.30, -0.26, 0.40, -0.24, 0.28, 0.20]
+  - time_from_start: 1.6
+    positions: [0.12, -0.80, 0.10, -2.40, 0.08, 1.35, 0.58]
+    velocities: [0.28, -0.26, 0.22, -0.32, 0.20, -0.18, -0.16]
+  - time_from_start: 2.4
+    positions: [-0.22, -0.52, -0.18, -1.98, -0.18, 1.80, 0.98]
+    velocities: [-0.24, 0.20, -0.18, 0.28, -0.16, 0.18, 0.14]
+  - time_from_start: 3.2
+    positions: [0.00, -0.70, 0.00, -2.30, 0.00, 1.50, 0.70]
+    velocities: [0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00]

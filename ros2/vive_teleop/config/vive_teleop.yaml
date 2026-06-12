@@ -1,0 +1,33 @@
+# Default parameters for vive_teleop_node (reference; launch files may override).
+
+vive_teleop_node_r:
+  ros__parameters:
+    arm_index: 0
+    delta_topic: /teleop/delta/right
+    delta_input_type: json
+    use_twist_input: false
+    control_hz: 500.0
+    teleop_scale: 1.0
+    pos_scale: 1.0
+    rot_scale: 1.0
+    ik_gain: 0.35
+    ik_damping: 0.08
+    max_joint_step_rad: 0.02
+    hold_when_disengaged: true
+    urdf_path: /home/prime/Dual_Arm_Hand_Imp_Ctrl_V1.0/libfranka/test/fr3.urdf
+
+vive_teleop_node_l:
+  ros__parameters:
+    arm_index: 1
+    delta_topic: /teleop/delta/left
+    delta_input_type: json
+    use_twist_input: false
+    control_hz: 500.0
+    teleop_scale: 1.0
+    pos_scale: 1.0
+    rot_scale: 1.0
+    ik_gain: 0.35
+    ik_damping: 0.08
+    max_joint_step_rad: 0.02
+    hold_when_disengaged: true
+    urdf_path: /home/prime/Dual_Arm_Hand_Imp_Ctrl_V1.0/libfranka/test/fr3.urdf

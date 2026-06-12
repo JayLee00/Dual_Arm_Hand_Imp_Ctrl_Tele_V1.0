@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "shm.h": "cpp",
+        "Ethercat_setting.h": "cpp",
+        "shm_test1.cpp": "cpp",
+        "sched.h": "cpp",
+        "ipc.h": "cpp"
+    }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>Franka Arm and Kistar Hand</name>
+  <version>0.0.1</version>
+  <description>The shared memory base package</description>
+
+  <maintainer email="sungwoo.park@kist.re.kr">sungwoo</maintainer>
+
+
+  <license>TODO</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>roscpp</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_export_depend>roscpp</build_export_depend>
+  <build_export_depend>std_msgs</build_export_depend>
+  <exec_depend>roscpp</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+
+  <export>
+
+  </export>
+</package>

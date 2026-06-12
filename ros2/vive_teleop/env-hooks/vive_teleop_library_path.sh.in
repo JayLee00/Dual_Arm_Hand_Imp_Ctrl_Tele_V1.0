@@ -1,0 +1,4 @@
+# Prepend bundled libfranka + pinocchio paths (avoid /usr/local libfranka pinocchio 3.4 mismatch).
+ament_prepend_unique_value LD_LIBRARY_PATH "@FRANKA_BUILD_DIR@"
+ament_prepend_unique_value LD_LIBRARY_PATH "@VIVE_TELEOP_PINOCCHIO_LIB_DIR@"
+ament_prepend_unique_value LD_LIBRARY_PATH "/opt/openrobots/lib"
